@@ -1,7 +1,7 @@
-*.dtb
 *.dtbo
 *.img
-*.ko
+!boot.img
+!dtbo.img
 .config
 Image
 Image.gz
